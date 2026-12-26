@@ -1,55 +1,124 @@
-# Student Performance Analyzer
 
-## About the Project
+# 📊 Student Performance Analyzer
 
-The Student Performance Analyzer is a Python based data analytics project that analyses student marks across Maths , Physics and Chemistry.
+A Python-based data analytics project that analyzes student academic performance across Mathematics, Physics, and Chemistry using data cleaning, statistical calculations, and visualization.
 
-It uses Excel data, Python, Pandas and Matplotlib to calculate averages, identify top-performing students and create visual reports.
+## 📌 About the Project
 
-## Technologies Used
+The Student Performance Analyzer is designed to explore student marks and generate meaningful insights from academic data.
 
-- Python
-- Pandas
-- Matplotlib
-- Microsoft Excel
-- VS Code
+Using Python, Pandas, and Matplotlib, this project processes Excel data, calculates student averages, identifies top performers, compares subject performance, and generates visual reports.
 
-## Features
+## 🎯 Project Objectives
 
-- Reads student data from an Excel file.
-- Checks for missing values and duplicate records.
-- Cleans the dataset.
-- Calculates individual student averages.
-- Identifies the top-performing student.
-- Calculates the overall class average.
-- Compares average marks across subjects.
-- Generates and saves visual charts.
+- Analyze student academic performance.
+- Clean and prepare data for analysis.
+- Calculate individual student averages.
+- Identify top-performing students.
+- Calculate overall class performance.
+- Compare average marks across subjects.
+- Generate meaningful data visualizations.
 
-## Project Files
+## ✨ Key Features
 
-- `student_analyzer.py` – Main Python program.
-- `student_performance.xlsx` – Student marks dataset.
-- `student_average_chart.png` – Student performance chart.
-- `subject_comparison.png` – Subject comparison chart.
+- Excel data import using Pandas.
+- Missing value and duplicate record checks.
+- Data cleaning and preprocessing.
+- Individual student average calculations.
+- Identification of top-performing students.
+- Overall class average calculation.
+- Subject-wise performance comparison.
+- Automated chart generation.
 
-## How to Run
+## 🛠️ Technologies Used
 
-1. Install Python.
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Pandas | Data manipulation and analysis |
+| Matplotlib | Data visualization |
+| OpenPyXL | Excel file handling |
+| Microsoft Excel | Dataset storage |
+| VS Code | Development environment |
 
-2. Install the required libraries:
+## 📂 Project Structure
 
-   `pip install pandas matplotlib openpyxl`
+```text
+Student_Performer_Analyser/
+│
+├── student_analyzer.py
+├── student_performance.xlsx
+├── student_average_chart.png
+├── subject_comparison.png
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-3. Keep the Excel file in the same folder as the Python program.
+## 📈 Project Visualizations
 
-4. Run:
+### 1. Student Average Performance
 
-   `python student_analyzer.py`
+![Student Average Chart](student_average_chart.png)
 
-## Learning Outcomes
+### 2. Subject-wise Performance Comparison
 
-Through this project, I practised data cleaning, data analysis, statistical calculations and data visualisation using Python.
+![Subject Comparison Chart](subject_comparison.png)
 
-## Author
+## ⚙️ Installation and Setup
 
-AI & Data Science Student
+### Step 1: Clone the repository
+
+```bash
+git clone https://github.com/aditisirohi1405/Student_Performer_Analyser.git
+```
+
+### Step 2: Navigate to the project folder
+
+```bash
+cd Student_Performer_Analyser
+```
+
+### Step 3: Install dependencies
+
+```bash
+py -m pip install -r requirements.txt
+```
+
+### Step 4: Run the Python program
+
+```bash
+py student_analyzer.py
+```
+
+Make sure the Excel dataset is in the same folder as the Python program.
+
+## 📁 Output
+
+The project generates visual reports that help understand:
+
+- Individual student performance.
+- Average marks across subjects.
+- Overall academic performance.
+
+## 📚 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Python programming.
+- Data cleaning and preprocessing.
+- Exploratory data analysis.
+- Statistical calculations.
+- Data visualization.
+- Working with Excel datasets.
+- Managing and publishing projects using Git and GitHub.
+
+## 👩‍💻 Author
+
+**AI & Data Science Student**
+
+GitHub: [@aditisirohi1405](https://github.com/aditisirohi1405)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
