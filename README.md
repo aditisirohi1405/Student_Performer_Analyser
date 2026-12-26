@@ -1,15 +1,15 @@
 
-# 📊 Student Performance Analyzer
+#  Student Performance Analyzer
 
 A Python-based data analytics project that analyzes student academic performance across Mathematics, Physics, and Chemistry using data cleaning, statistical calculations, and visualization.
 
-## 📌 About the Project
+##  About the Project
 
 The Student Performance Analyzer is designed to explore student marks and generate meaningful insights from academic data.
 
 Using Python, Pandas, and Matplotlib, this project processes Excel data, calculates student averages, identifies top performers, compares subject performance, and generates visual reports.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Analyze student academic performance.
 - Clean and prepare data for analysis.
@@ -19,7 +19,7 @@ Using Python, Pandas, and Matplotlib, this project processes Excel data, calcula
 - Compare average marks across subjects.
 - Generate meaningful data visualizations.
 
-## ✨ Key Features
+##  Key Features
 
 - Excel data import using Pandas.
 - Missing value and duplicate record checks.
@@ -30,7 +30,7 @@ Using Python, Pandas, and Matplotlib, this project processes Excel data, calcula
 - Subject-wise performance comparison.
 - Automated chart generation.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -41,7 +41,7 @@ Using Python, Pandas, and Matplotlib, this project processes Excel data, calcula
 | Microsoft Excel | Dataset storage |
 | VS Code | Development environment |
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Student_Performer_Analyser/
@@ -55,7 +55,7 @@ Student_Performer_Analyser/
 └── .gitignore
 ```
 
-## 📈 Project Visualizations
+## Project Visualizations
 
 ### 1. Student Average Performance
 
@@ -65,7 +65,7 @@ Student_Performer_Analyser/
 
 ![Subject Comparison Chart](subject_comparison.png)
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 ### Step 1: Clone the repository
 
@@ -93,7 +93,7 @@ py student_analyzer.py
 
 Make sure the Excel dataset is in the same folder as the Python program.
 
-## 📁 Output
+##  Output
 
 The project generates visual reports that help understand:
 
@@ -101,7 +101,7 @@ The project generates visual reports that help understand:
 - Average marks across subjects.
 - Overall academic performance.
 
-## 📚 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -113,7 +113,7 @@ Through this project, I gained practical experience in:
 - Working with Excel datasets.
 - Managing and publishing projects using Git and GitHub.
 
-## 👩‍💻 Author
+##  Author
 
 **AI & Data Science Student**
 
@@ -121,4 +121,4 @@ GitHub: [@aditisirohi1405](https://github.com/aditisirohi1405)
 
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository!
+ If you find this project interesting, feel free to explore the repository!
